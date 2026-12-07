@@ -44,7 +44,7 @@ jobs:
       matrix: |
         [
           {"os":"windows-latest", "arch":"amd64"},
-          {"os":"macos-14",       "arch":"arm64"},
+          {"os":"macos-15",       "arch":"arm64"},
           {"os":"macos-15-large", "arch":"amd64"},
           {"os":"ubuntu-large-arm64", "arch":"arm64"},
           {"os":"ubuntu-large-amd64", "arch":"amd64"}
